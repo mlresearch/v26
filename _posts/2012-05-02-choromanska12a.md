@@ -25,6 +25,7 @@ lastpage: 18
 page: 1-18
 order: 1
 cycles: false
+bibtex_author: Choromanska, Anna and Monteleoni, Claire
 author:
 - given: Anna
   family: Choromanska

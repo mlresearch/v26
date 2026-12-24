@@ -24,6 +24,7 @@ lastpage: 97
 page: 86-97
 order: 86
 cycles: false
+bibtex_author: Salperwyck, Christophe and Urvoy, Tanguy
 author:
 - given: Christophe
   family: Salperwyck
