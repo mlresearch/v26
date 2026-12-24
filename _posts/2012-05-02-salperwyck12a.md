@@ -13,6 +13,7 @@ abstract: 'The  \emphPascal Exploration & Exploitation challenge 2011 seeks to e
   combination strategies: online bagging, exponential weighting, linear ranker, and
   simple averaging.'
 pdf: http://proceedings.mlr.press/v26/salperwyck12a/salperwyck12a.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: salperwyck12a
